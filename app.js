@@ -2,7 +2,7 @@
 const sb=supabase.createClient('https://npqnpeysdgyayoswyezy.supabase.co','sb_publishable_CySXbjIc_F8xjo_g0gG61g_IRNd2ZV6');
 // Each account is tied to its email AND Supabase user ID
 const ACCOUNTS=[
-  {name:'Newan',email:'newannsimitha3@gamil.com',uid:'f67627e6-2158-4ebd-a6b4-1934b58c9db4'},
+  {name:'Newan',email:'newannsimitha3@gmail.com',uid:'f67627e6-2158-4ebd-a6b4-1934b58c9db4'},
   {name:'Shanira',email:'burhnah0@gmail.com',uid:'614dad51-b28f-4f43-a6f1-fa67692a0880'}
 ];
 const account=u=>ACCOUNTS.find(a=>a.uid===u.id&&a.email===u.email);
