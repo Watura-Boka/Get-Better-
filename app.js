@@ -1,6 +1,6 @@
 // Publishable key only. Never put a secret/service_role key here.
 const sb=supabase.createClient('https://npqnpeysdgyayoswyezy.supabase.co','sb_publishable_CySXbjIc_F8xjo_g0gG61g_IRNd2ZV6');
-const EMAILS=['newannsimitha3@gamil.com','burhnah0@gmail.com'];
+const EMAILS=['newannsimitha3@gmail.com','burhnah0@gmail.com'];
 const NAMES={'f67627e6-2158-4ebd-a6b4-1934b58c9db4':'Newan','614dad51-b28f-4f43-a6f1-fa67692a0880':'Shanira'};
 const $=s=>document.querySelector(s),app=$('#app');
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
